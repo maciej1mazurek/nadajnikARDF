@@ -4,4 +4,6 @@ Nadajnik do radioorientacji sportowej nadający zadany znak w kodzie Morse'a w p
 ## Rejestr LLM
 | Plik / fragment | Narzędzie | Do czego użyto i jak zweryfikowano |
 | :--- | :--- | :--- |
-| Repozytorium | Gemini | Skonsultowano bazowy wygląd repozytorium oraz gpomoc w konfiguracji PlatformIO |
+| Repozytorium | Gemini | Skonsultowano bazowy wygląd repozytorium |
+| platformio.ini | Gemini | Skonsultowano konfigurację środowiska, weryfikacja: dokumentacja PlatformIO |
+| .github/workflows/ci.yml | Skonsultowano założenia Pipeline'a, weryfikacja: dokumentacja Github Actions |
