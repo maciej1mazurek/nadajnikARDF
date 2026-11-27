@@ -6,4 +6,4 @@ Nadajnik do radioorientacji sportowej nadający zadany znak w kodzie Morse'a w p
 | :--- | :--- | :--- |
 | Repozytorium | Gemini | Skonsultowano bazowy wygląd repozytorium |
 | platformio.ini | Gemini | Skonsultowano konfigurację środowiska, weryfikacja: dokumentacja PlatformIO |
-| .github/workflows/ci.yml | Skonsultowano założenia Pipeline'a, weryfikacja: dokumentacja Github Actions |
+| .github/workflows/ci.yml | Gemini | Skonsultowano założenia Pipeline'a, weryfikacja: dokumentacja Github Actions |
