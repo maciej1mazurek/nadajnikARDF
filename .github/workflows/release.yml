@@ -25,7 +25,7 @@ jobs:
       - name: Build PlatformIO Project
         run: pio run -e nanoatmega328
       - name: Rename firmware
-        run: cp .pio/build/nanoatmega328/firmware.hex nadajnikARDF-${GITHUB_REF_NAME}.hex
+        run: cp .pio/build/nanoatmega328/firmware.hex nadajnikARDF-${GITHUB_REF_NAME}.hex #LLM: Claude; Podsunięta linijka
       - name: Create Release
         uses: softprops/action-gh-release@v3
         with:
